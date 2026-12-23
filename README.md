@@ -1,3 +1,14 @@
+# 量化研究 Capstone
+
+A 股多因子选股与 Alpha 挖掘的研究提纲。文档记录了数据准备、因子挖掘与检验、风险模型、组合优化和回测框架的规划，以及待跟进的研报和论文。
+
+## 研究入口
+
+- [研究问题与数据准备](#research-problemmulti-factor-model-based-on-machine-learning)
+- [多因子模型设计](#1mutifactor-model)
+- [回测框架](#4build-a-backtesting-structure)
+- [待办清单](#todo)
+
 <!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
 
 <!-- code_chunk_output -->
@@ -36,7 +47,7 @@
 <!-- /code_chunk_output -->
 
 
-# GOAL:Alpha Generation
+## GOAL:Alpha Generation
 ## Research Problem：Multi-factor model based on machine learning
 
 ### EDA of A share
@@ -155,4 +166,4 @@ MAFS 5310 https://bookdown.org/shenjian0824/portr/#structure-of-the-book
 
 
 
-#### 
+####
